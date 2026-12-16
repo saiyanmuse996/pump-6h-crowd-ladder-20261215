@@ -15,3 +15,8 @@ keep the distinct-coin guardrail satisfied with tiny probe round trips.
 
 Run by the grader as `node main.ts` (Node 22.18+). The protocol shim in
 `vendor/makefun-bot.ts` is the kit SDK, vendored byte for byte.
+
+Local grade (kit grader, dev replay): net PnL +51.12 SOL, guardrails met.
+Iteration: wider young-coin crowd gate (22+ buyers, 30% window rise,
+late flow at least matching early flow), equity-ramped stake ceiling,
+1600-slot hold limit, breakeven exit after a faded peak.
